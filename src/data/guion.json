@@ -1,0 +1,258 @@
+{
+  "umbral": {
+    "titulo": "El Umbral",
+    "lineas": [
+      {
+        "id": "u1",
+        "texto": "Respira hondo... bienvenido a Andes Vivos. Aquí, nada es solo lo que parece: cada roca, cada columna de humo y cada mapa es un signo que cuenta una historia. Tu viaje comienza aprendiendo a leerlos.",
+        "habla": "Respira hondo... bienvenido a Andes Vivos. Aquí, nada es solo lo que parece... cada roca, cada columna de humo y cada mapa es un signo que cuenta una historia. Tu viaje comienza aprendiendo a leerlos.",
+        "pausaMs": 600
+      },
+      {
+        "id": "u2",
+        "texto": "Mira el globo frente a ti. Ecuador descansa sobre el Cinturón de Fuego del Pacífico, y cada destello es un gigante despierto: Cotopaxi, Tungurahua, Pichincha, Chimborazo, Reventador y Sangay.",
+        "habla": "Mira el globo frente a ti... Ecuador descansa sobre el Cinturón de Fuego del Pacífico, y cada destello es un gigante despierto: Kotopáksi, Tungurawa, Pichincha, Chimborazo, Reventador y Sangay.",
+        "pausaMs": 600
+      },
+      {
+        "id": "u3",
+        "texto": "El filósofo Charles Peirce descubrió tres formas de leer el mundo. El ícono se parece a lo que representa. El índice guarda una huella directa, como el humo que delata al fuego. Y el símbolo nace de un acuerdo humano. Acércate a los tres pedestales... y descifra su código.",
+        "habla": "El filósofo Charles Pirs descubrió tres formas de leer el mundo... El ícono se parece a lo que representa. El índice guarda una huella directa, como el humo que delata al fuego. Y el símbolo nace de un acuerdo humano... Acércate a los tres pedestales y descifra su código.",
+        "pausaMs": 400
+      },
+      {
+        "id": "u4",
+        "texto": "Bien leído... ya sabes mirar más allá de la superficie. Escucha cómo se abre el umbral: los gigantes de fuego te esperan.",
+        "habla": "Bien leído... ya sabes mirar más allá de la superficie. Escucha cómo se abre el umbral... los gigantes de fuego te esperan.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": [
+      { "id": "humo", "pregunta": "El humo que sube de un volcán: ¿ícono, índice o símbolo?", "opciones": ["Ícono", "Índice", "Símbolo"], "correcta": "Índice", "explicacion": "Donde hay humo, hubo fuego: es huella directa, no imagen ni acuerdo." },
+      { "id": "maqueta", "pregunta": "La maqueta del volcán: ¿ícono, índice o símbolo?", "opciones": ["Ícono", "Índice", "Símbolo"], "correcta": "Ícono", "explicacion": "Se parece a lo que representa: eso es un ícono." },
+      { "id": "bandera", "pregunta": "La bandera tricolor: ¿ícono, índice o símbolo?", "opciones": ["Ícono", "Índice", "Símbolo"], "correcta": "Símbolo", "explicacion": "Tres franjas de color no se parecen a un país, pero acordamos que lo representan: es un símbolo." }
+    ]
+  },
+  "sala1": {
+    "titulo": "Sala 1 · Gigantes de Fuego",
+    "lentes": {
+      "cientifico": "Lente científico (denotación): cotas de altitud (3 000 a 5 023 m), cámara magmática, gases y presión. Se mide, se monitorea, se predice.",
+      "cultural": "Lente cultural (connotación): Mama Tungurahua frente a Taita Chimborazo unidos bajo la Chakana. El volcán tiene nombre, carácter y familia."
+    },
+    "lineas": [
+      {
+        "id": "s1_1",
+        "texto": "Siente el viento del páramo... frente a ti respira el Tungurahua. Una misma montaña puede leerse con dos miradas: para la ciencia es magma, gases y presión; para la memoria andina tiene nombre, carácter y familia. Cambia de lente y escucha cómo se transforma el paisaje.",
+        "habla": "Siente el viento del páramo... frente a ti respira el Tungurawa. Una misma montaña puede leerse con dos miradas: para la ciencia es magma, gases y presión... para la memoria andina tiene nombre, carácter y familia. Cambia de lente y escucha cómo se transforma el paisaje.",
+        "pausaMs": 650
+      },
+      {
+        "id": "s1_2",
+        "texto": "En kichwa, Tungurahua significa «garganta de fuego». Y a través del valle, los pueblos andinos llaman a estas cumbres Mama Tungurahua y Taita Chimborazo: una madre ardiente y un padre nevado que dialogan desde hace siglos.",
+        "habla": "En kichua, Tungurawa significa... garganta de fuego. Y a través del valle, los pueblos andinos llaman a estas cumbres Mama Tungurawa y Taita Chimborazo: una madre ardiente y un padre nevado que dialogan desde hace siglos.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s1_3",
+        "texto": "Con el Cotopaxi ocurre un misterio fascinante: su nombre resistió el paso de los siglos, pero su significado original aún se debate. En semiótica, a ese viaje del sentido a través del tiempo lo llamamos diacronía.",
+        "habla": "Con el Kotopáksi ocurre un misterio fascinante... su nombre resistió el paso de los siglos, pero su significado original aún se debate. En semiótica, a ese viaje del sentido a través del tiempo lo llamamos diacronía.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s1_4",
+        "texto": "Recorre este mirador con calma: entre el cenizómetro, la estela bilingüe y el altar andino se esconden tres claves esenciales del signo.",
+        "habla": "Recorre este mirador con calma... entre el cenizómetro, la estela bilingüe y el altar andino se esconden tres claves esenciales del signo.",
+        "pausaMs": 400
+      },
+      {
+        "id": "s1_5",
+        "texto": "Mismo volcán, dos verdades que conviven: denotar es describir lo que algo es; connotar es revelar lo que significa para nosotros. Has descifrado la primera sala... prepárate, porque ahora la tierra va a hablar.",
+        "habla": "Mismo volcán, dos verdades que conviven... denotar es describir lo que algo es; connotar es revelar lo que significa para nosotros. Has descifrado la primera sala... prepárate, porque ahora la tierra va a hablar.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": [
+      { "id": "ceniza", "pregunta": "La ceniza recolectada en el cenizómetro tras la erupción: ¿ícono, índice o símbolo?", "opciones": ["Ícono", "Índice", "Símbolo"], "correcta": "Índice", "explicacion": "La ceniza ocurre por la erupción: es su huella física directa. No se parece a ella ni se acordó, por eso es un índice." },
+      { "id": "tungurahua", "pregunta": "En la estela bilingüe, «Tungurahua» (la palabra) y «garganta de fuego» (la idea): ¿cuál es el significante?", "opciones": ["La palabra", "La idea"], "correcta": "La palabra", "explicacion": "Saussure: el significante es la forma material (sonidos y letras); el significado, el concepto mental. El signo es la unión de ambos." },
+      { "id": "mama", "pregunta": "En el altar andino, llamarla «Mama Tungurahua»: ¿metáfora o descripción literal?", "opciones": ["Metáfora", "Literal"], "correcta": "Metáfora", "explicacion": "El volcán no es madre biológica, pero se le dice así: una metáfora tan antigua que ya es parte de la cosmovisión andina." }
+    ]
+  },
+  "sala2": {
+    "titulo": "Sala 2 · Cuando la Tierra Habló",
+    "lineas": [
+      {
+        "id": "s2_1",
+        "texto": "Escucha el silencio bajo tus pies... kilómetros abajo, la placa de Nazca empuja sin tregua bajo Sudamérica. Cuando esa tensión acumulada por décadas se rompe en un segundo, la corteza se fractura y deja su firma sobre el territorio.",
+        "habla": "Escucha el silencio bajo tus pies... kilómetros abajo, la placa de Nazca empuja sin tregua bajo Sudamérica. Cuando esa tensión acumulada por décadas se rompe en un segundo, la corteza se fractura y deja su firma sobre el territorio.",
+        "pausaMs": 650
+      },
+      {
+        "id": "s2_2",
+        "texto": "Esta galería guarda cuatro fechas grabadas en la memoria del Ecuador: Ibarra en 1868, Ambato y Pelileo en 1949, El Reventador en 1987 y Pedernales en 2016. Cada monumento conserva la crónica de un instante que cambió al país.",
+        "habla": "Esta galería guarda cuatro fechas grabadas en la memoria del Ecuador... Ibarra en mil ochocientos sesenta y ocho, Ambato y Pelileo en mil novecientos cuarenta y nueve, El Reventador en mil novecientos ochenta y siete, y Pedernales en dos mil dieciséis. Cada monumento conserva la crónica de un instante que cambió al país.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s2_3",
+        "texto": "Detenerse en un solo terremoto, congelado en su hora exacta, es hacer una lectura sincrónica. Unir los cuatro a lo largo de los siglos para descubrir cómo aprendimos a resistir es una lectura diacrónica.",
+        "habla": "Detenerse en un solo terremoto, congelado en su hora exacta, es hacer una lectura sincrónica... Unir los cuatro a lo largo de los siglos para descubrir cómo aprendimos a resistir es una lectura diacrónica.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s2_4",
+        "texto": "Cuando estés listo, despierta el simulador sísmico para sentir el golpe de las ondas P y S... y explora los tres signos de esta falla.",
+        "habla": "Cuando estés listo, despierta el simulador sísmico para sentir el golpe de las ondas Pe y Ese... y explora los tres signos de esta falla.",
+        "pausaMs": 400
+      },
+      {
+        "id": "s2_5",
+        "texto": "Has leído la memoria sísmica del Ecuador. Cada grieta en la roca es un índice del pasado... y cada lección aprendida reescribe nuestro código hacia el futuro.",
+        "habla": "Has leído la memoria sísmica del Ecuador... Cada grieta en la roca es un índice del pasado, y cada lección aprendida reescribe nuestro código hacia el futuro.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": [
+      { "id": "grieta", "pregunta": "La grieta abierta en la roca tras el movimiento de la falla: ¿ícono, índice o símbolo?", "opciones": ["Ícono", "Índice", "Símbolo"], "correcta": "Índice", "explicacion": "La fractura en el suelo es una huella física directa dejada por el paso de las ondas sísmicas: por eso es un índice." },
+      { "id": "historia", "pregunta": "Comparar los sismos de 1868, 1949, 1987 y 2016 para ver cómo evolucionaron nuestras normas de construcción a través de los siglos: ¿sincronía o diacronía?", "opciones": ["Sincronía", "Diacronía"], "correcta": "Diacronía", "explicacion": "Saussure: la sincronía analiza un estado en un instante fijo; la diacronía estudia cómo evolucionan los signos y las prácticas a través del tiempo." },
+      { "id": "hablo", "pregunta": "Decir que en el terremoto «la Tierra habló» o «rugió»: ¿metáfora o denotación científica?", "opciones": ["Metáfora", "Denotación científica"], "correcta": "Metáfora", "explicacion": "La corteza terrestre libera energía elástica, no tiene voz. Atribuirle palabra o rugido es una metáfora que humaniza a la naturaleza." }
+    ]
+  },
+  "sala3": {
+    "titulo": "Sala 3 · Guardianes de la Montaña",
+    "lineas": [
+      {
+        "id": "s3_1",
+        "texto": "Un volcán nunca despierta en silencio... antes de rugir, susurra cientos de signos invisibles. Desde 1983, el Instituto Geofísico de la Escuela Politécnica Nacional escucha ese pulso día y noche desde las montañas del Ecuador.",
+        "habla": "Un volcán nunca despierta en silencio... antes de rugir, susurra cientos de signos invisibles. Desde mil novecientos ochenta y tres, el Instituto Geofísico de la Escuela Politécnica Nacional escucha ese pulso día y noche desde las montañas del Ecuador.",
+        "pausaMs": 650
+      },
+      {
+        "id": "s3_2",
+        "texto": "Aquí cobra vida el signo triádico de Peirce. El trazo vibrante en la pantalla es el representamen; la fractura real de roca bajo el cráter es el objeto; y el diagnóstico que formula el sismólogo es el interpretante.",
+        "habla": "Aquí cobra vida el signo triádico de Pirs... El trazo vibrante en la pantalla es el representamen; la fractura real de roca bajo el cráter es el objeto; y el diagnóstico que formula el sismólogo es el interpretante.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s3_3",
+        "texto": "Pero esas líneas serían un enigma sin un código que traduzca a otro código: la tabla de ondas y la escala de magnitud. Cuando un lenguaje explica cómo funciona otro lenguaje, estamos frente al metalenguaje.",
+        "habla": "Pero esas líneas serían un enigma sin un código que traduzca a otro código... la tabla de ondas y la escala de magnitud. Cuando un lenguaje explica cómo funciona otro lenguaje, estamos frente al metalenguaje.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s3_4",
+        "texto": "Escucha la radio de los vigías y el pulso del sismograma en vivo. Puedes inyectar una señal volcánica en la pantalla y descifrar las tres estaciones del observatorio.",
+        "habla": "Escucha la radio de los vigías y el pulso del sismograma en vivo... Puedes inyectar una señal volcánica en la pantalla y descifrar las tres estaciones del observatorio.",
+        "pausaMs": 400
+      },
+      {
+        "id": "s3_5",
+        "texto": "Científicos de la Politécnica y vigías comunitarios forman una misma red de escucha: traducen el idioma profundo de la Tierra en alertas que salvan vidas.",
+        "habla": "Científicos de la Politécnica y vigías comunitarios forman una misma red de escucha... traducen el idioma profundo de la Tierra en alertas que salvan vidas.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": [
+      { "id": "triadico", "pregunta": "En el signo triádico de Peirce: si el trazo en la pantalla es el representamen y la fractura de roca en el volcán es el objeto, ¿qué es el diagnóstico «sismo volcano-tectónico» que formula el sismólogo?", "opciones": ["El interpretante", "El referente físico", "Un ícono puro"], "correcta": "El interpretante", "explicacion": "En Peirce, el interpretante es el sentido o concepto más desarrollado que el signo (representamen) produce en quien lo lee e interpreta." },
+      { "id": "metalenguaje", "pregunta": "La tabla técnica que enseña qué significan las siglas VT, LP y la escala de magnitud Mw dentro del sismograma cumple una función de:", "opciones": ["Metalenguaje", "Metáfora poética", "Onomatopeya"], "correcta": "Metalenguaje", "explicacion": "El metalenguaje es un código o lenguaje que sirve para definir, traducir y explicar cómo funciona otro código." },
+      { "id": "semaforo", "pregunta": "El semáforo de alerta volcánica (blanco, amarillo, naranja y rojo) y la clave de radio de los vigías significan un nivel de peligro por convención social: ¿qué tipo de signo predomina?", "opciones": ["Ícono", "Índice", "Símbolo"], "correcta": "Símbolo", "explicacion": "Los colores del semáforo no se parecen a una erupción ni son causados físicamente por ella: significan niveles de alerta por un acuerdo institucional y comunitario (símbolo)." }
+    ]
+  },
+  "sala4": {
+    "titulo": "Sala 4 · Ingeniería que Resiste",
+    "lineas": [
+      {
+        "id": "s4_1",
+        "texto": "Comprender los signos de la Tierra no basta si no transformamos nuestra manera de habitarla. En este laboratorio, la ingeniería civil y la gestión de riesgos convierten el conocimiento sísmico en estructuras y señales que protegen la vida.",
+        "habla": "Comprender los signos de la Tierra no basta si no transformamos nuestra manera de habitarla... En este laboratorio, la ingeniería civil y la gestión de riesgos convierten el conocimiento sísmico en estructuras y señales que protegen la vida.",
+        "pausaMs": 650
+      },
+      {
+        "id": "s4_2",
+        "texto": "Observa los dos edificios sobre la mesa vibratoria: uno rígido y vulnerable que cede ante el temblor; el otro, con aisladores basales y diagonales, que disipa la energía con elegancia. Ese contraste directo es una poderosa figura de retórica visual: la antítesis.",
+        "habla": "Observa los dos edificios sobre la mesa vibratoria... uno rígido y vulnerable que cede ante el temblor; el otro, con aisladores basales y diagonales, que disipa la energía con elegancia. Ese contraste directo es una poderosa figura de retórica visual... la antítesis.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s4_3",
+        "texto": "Y mira a tu alrededor: la señalética de evacuación y el mapa de lahares no buscan adornar, buscan salvarte en un segundo. Combinan la silueta humana —un ícono— con el verde normativo —un símbolo— para hablarle directo a tu instinto.",
+        "habla": "Y mira a tu alrededor... la señalética de evacuación y el mapa de lahares no buscan adornar, buscan salvarte en un segundo. Combinan la silueta humana, un ícono, con el verde normativo, un símbolo, para hablarle directo a tu instinto.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s4_4",
+        "texto": "Pon en marcha la mesa vibratoria para ver la antítesis en acción... y recorre las tres estaciones del laboratorio.",
+        "habla": "Pon en marcha la mesa vibratoria para ver la antítesis en acción... y recorre las tres estaciones del laboratorio.",
+        "pausaMs": 400
+      },
+      {
+        "id": "s4_5",
+        "texto": "Construir con rigor sismorresistente y respetar una ruta de evacuación es nuestra respuesta más inteligente al lenguaje de los Andes. El último recinto del museo ya te espera.",
+        "habla": "Construir con rigor sismorresistente y respetar una ruta de evacuación es nuestra respuesta más inteligente al lenguaje de los Andes... El último recinto del museo ya te espera.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": [
+      { "id": "mesa", "pregunta": "Poner lado a lado en la mesa vibratoria un edificio vulnerable que colapsa frente a otro sismorresistente que resiste, para persuadirnos de construir bien, es una figura de retórica visual llamada:", "opciones": ["Antítesis (contraste)", "Hipérbole", "Sinécdoque"], "correcta": "Antítesis (contraste)", "explicacion": "La antítesis visual contrapone dos realidades opuestas en una misma escena para que el mensaje persuasivo sea inmediato e inolvidable." },
+      { "id": "senal", "pregunta": "La señal verde de «Salida de emergencia / Evacuación» combina una silueta humana corriendo con una flecha y el color verde de la norma INEN/ISO. ¿Qué combina esta iconografía?", "opciones": ["Ícono y símbolo", "Solo índice físico", "Metáfora y rima"], "correcta": "Ícono y símbolo", "explicacion": "La figura humana corriendo se parece a una persona (ícono), mientras que la flecha y el código de color verde significan seguridad y dirección por convención internacional (símbolo)." },
+      { "id": "mapa_lahar", "pregunta": "El mapa de peligro de lahares y el cartel «Evacúe hacia zona alta / Punto de encuentro» buscan ante todo que el ciudadano actúe y se ponga a salvo. ¿Qué función comunicativa predomina?", "opciones": ["Apelativa o conativa", "Poética o estética", "Fática"], "correcta": "Apelativa o conativa", "explicacion": "La función apelativa o conativa (Jakobson) está centrada en el receptor: busca provocar en él una reacción, conducta o acción inmediata para salvar su vida." }
+    ]
+  },
+  "sala5": {
+    "titulo": "Sala 5 · Ecuador se Levanta",
+    "lineas": [
+      {
+        "id": "s5_1",
+        "texto": "Empezamos este recorrido con asombro frente a los volcanes... y llegamos aquí con orgullo por cómo respondemos juntos. En el Ecuador, la montaña no es solo geología: late en el centro mismo de nuestra identidad.",
+        "habla": "Empezamos este recorrido con asombro frente a los volcanes... y llegamos aquí con orgullo por cómo respondemos juntos. En el Ecuador, la montaña no es solo geología... late en el centro mismo de nuestra identidad.",
+        "pausaMs": 650
+      },
+      {
+        "id": "s5_2",
+        "texto": "Contempla el Escudo Nacional: el Chimborazo nevado y el río Guayas entrelazan Sierra y Costa dentro de un solo emblema. Así, un gigante natural se transformó en un mito cultural de unidad.",
+        "habla": "Contempla el Escudo Nacional... el Chimborazo nevado y el río Guayas entrelazan Sierra y Costa dentro de un solo emblema. Así, un gigante natural se transformó en un mito cultural de unidad.",
+        "pausaMs": 600
+      },
+      {
+        "id": "s5_3",
+        "texto": "Bajo esta bóveda de luces honramos abril de 2016... cuando la tierra se quebró en Manabí y Esmeraldas, pero miles de manos de todo el país tejieron una narrativa colectiva de solidaridad.",
+        "habla": "Bajo esta bóveda de luces honramos abril de dos mil dieciséis... cuando la tierra se quebró en Manabí y Esmeraldas, pero miles de manos de todo el país tejieron una narrativa colectiva de solidaridad.",
+        "pausaMs": 650
+      },
+      {
+        "id": "s5_4",
+        "texto": "Y frente a ti brilla el portal de la ucronía: ¿y si el Cotopaxi despertara hoy como en 1877, pero encontrara a todo un país que sabe leer los signos a tiempo? Enciende la bóveda, descifra las últimas tres piezas y descubre tu perfil en la Bitácora.",
+        "habla": "Y frente a ti brilla el portal de la ucronía... ¿y si el Kotopáksi despertara hoy como en mil ochocientos setenta y siete, pero encontrara a todo un país que sabe leer los signos a tiempo? Enciende la bóveda, descifra las últimas tres piezas y descubre tu perfil en la Bitácora.",
+        "pausaMs": 450
+      },
+      {
+        "id": "s5_5",
+        "texto": "Has completado Andes Vivos. Ahora sabes que una columna de ceniza, un sismograma, una señal verde y un escudo hablan el mismo idioma: el de un país vivo que aprende a escuchar su territorio. Tu Bitácora final te espera.",
+        "habla": "Has completado Andes Vivos... Ahora sabes que una columna de ceniza, un sismograma, una señal verde y un escudo hablan el mismo idioma: el de un país vivo que aprende a escuchar su territorio. Tu Bitácora final te espera.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": [
+      { "id": "escudo", "pregunta": "Incluir al volcán Chimborazo dentro del Escudo del Ecuador para representar la grandeza y unidad de la nación transforma un fenómeno natural en:", "opciones": ["Un símbolo patrio y mito cultural", "Un índice meteorológico", "Un dato meramente denotativo"], "correcta": "Un símbolo patrio y mito cultural", "explicacion": "Roland Barthes explicó cómo la cultura toma signos previos (un volcán real) y los carga con un segundo sentido colectivo: identidad, soberanía y unidad nacional." },
+      { "id": "boveda", "pregunta": "Las luces encendidas en homenaje a Pedernales 2016 y las cadenas humanas de ayuda construyen una memoria compartida de resiliencia. En semiótica cultural, esto funciona como:", "opciones": ["Una narrativa cultural colectiva", "Un código binario de máquina", "Una señal exclusivamente vial"], "correcta": "Una narrativa cultural colectiva", "explicacion": "Las narrativas culturales son relatos y rituales simbólicos con los que una comunidad da sentido a la tragedia y reafirma su cohesión." },
+      { "id": "ucronia", "pregunta": "El portal «¿Y si el Cotopaxi erupcionara hoy como en 1877, pero con alerta temprana y evacuación a tiempo?» plantea un escenario histórico alternativo. ¿Cómo se llama este recurso narrativo?", "opciones": ["Ucronía", "Sincronía pura", "Onomatopeya"], "correcta": "Ucronía", "explicacion": "La ucronía imagina cómo cambiaría la historia si se alterara una condición clave; aquí demuestra que saber leer los signos científicos y preventivos transforma el destino." }
+    ]
+  },
+  "bitacora": {
+    "titulo": "Bitácora · Score del Lector de Signos",
+    "lineas": [
+      {
+        "id": "b1",
+        "texto": "Bienvenido al Salón de la Bitácora. Frente a ti se proyecta tu puntaje total, tus aciertos al primer intento y tu rango como lector de signos de los Andes.",
+        "habla": "Bienvenido al Salón de la Bitácora... Frente a ti se proyecta tu puntaje total, tus aciertos al primer intento y tu rango como lector de signos de los Andes.",
+        "pausaMs": 550
+      },
+      {
+        "id": "b2",
+        "texto": "Toca cualquiera de los seis portales alrededor de la sala, o usa la barra superior, para viajar libremente al Umbral o a cualquiera de las cinco salas y completar los signos que desees.",
+        "habla": "Toca cualquiera de los seis portales alrededor de la sala, o usa la barra superior, para viajar libremente al Umbral o a cualquiera de las cinco salas y completar los signos que desees.",
+        "pausaMs": 400
+      }
+    ],
+    "signos": []
+  }
+}

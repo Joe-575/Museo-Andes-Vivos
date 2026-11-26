@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Andes Vivos · Museo de Semiótica y Territorio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<!-- Portada editorial superpuesta a la fachada 3D viva del museo -->
+<section id="start" aria-label="Bienvenida a Museo Andes Vivos">
+  <div class="start-frame" aria-hidden="true"></div>
+  <header class="start-top">
+    <span class="mono">MUSEO DE SEMIÓTICA Y TERRITORIO · EPN</span>
+    <span class="mono">0°12′37″ S · 78°29′22″ W · 2 850 M S. N. M.</span>
+  </header>
+  <div class="start-hero">
+    <span class="kicker">EXPOSICIÓN PERMANENTE · QUITO, ECUADOR</span>
+    <h1>Andes <em>Vivos</em></h1>
+    <p>Arquitectura, volcanes y sismos del Ecuador leídos como un sistema de signos. Recorre cinco galerías y descubre cómo la ciencia, la memoria y la ingeniería descifran el lenguaje de la cordillera.</p>
+    <div class="start-cta">
+      <button id="go"><span>Iniciar recorrido</span><i aria-hidden="true">→</i></button>
+      <span class="audio-note">Se recomienda usar audífonos para la audioguía espacial</span>
+    </div>
+  </div>
+  <footer class="start-foot">
+    <span>PC: WASD para caminar · Arrastrar para mirar · Clic en piezas y cédulas</span>
+    <span>MÓVIL: Joystick táctil · Arrastrar vista · Tocar obras</span>
+  </footer>
+</section>
+
+<!-- Velo arquitectónico multi-modo para transiciones diferenciadas entre salas -->
+<div id="transition" aria-hidden="true">
+  <i class="t-top"></i>
+  <i class="t-bot"></i>
+  <i class="t-left"></i>
+  <i class="t-right"></i>
+  <i class="t-wash"></i>
+  <i class="t-iris"></i>
+  <div class="t-meta">
+    <span class="t-code"></span>
+    <strong class="t-label"></strong>
+  </div>
+</div>
+
+<div id="title"></div>
+<nav id="journey" hidden aria-label="Recorrido del museo"></nav>
+<div id="hud-left" hidden>
+  <div class="row">
+    <button id="hud-toggle" title="Menú del museo" aria-label="Menú del museo">☰</button>
+    <div id="count" title="Signos catalogados en tu bitácora">00 / 18</div>
+    <button id="audio-btn" hidden title="Audioguía">⏸</button>
+  </div>
+  <div id="hud-opts" hidden>
+    <button id="reset">Centrar vista</button>
+    <button id="amb-btn">Paisaje sonoro: Activo</button>
+    <button id="cc-btn">Subtítulos: Activos</button>
+    <button id="fs-btn">Pantalla completa</button>
+  </div>
+</div>
+<div id="hud-right" hidden>
+  <div id="lenses" hidden>
+    <button data-l="cientifico">Lente científico</button>
+    <button data-l="cultural">Lente cultural</button>
+  </div>
+  <button id="action-btn" hidden></button>
+  <button id="next" hidden>Siguiente sala →</button>
+  <button id="prev" hidden>← Sala anterior</button>
+</div>
+<div id="panel" hidden></div>
+<div id="ask" hidden></div>
+<div id="profile" hidden></div>
+<div id="hint" hidden></div>
+<div id="sub" hidden></div>
+<div id="toasts"></div>
+<div id="vignette"></div>
+<div id="flash"></div>
+<div id="joy"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
